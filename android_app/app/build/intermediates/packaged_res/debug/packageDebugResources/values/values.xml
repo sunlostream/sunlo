@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="dark_bg">#FF121212</color>
+    <color name="indigo_500">#FF6366F1</color>
+    <color name="indigo_700">#FF4338CA</color>
+    <color name="white">#FFFFFFFF</color>
+    <string name="app_name">Sunlo</string>
+    <style name="Base.Theme.Sunlo" parent="Theme.Material3.DayNight.NoActionBar">
+        
+        <item name="colorPrimary">@color/indigo_500</item>
+        <item name="colorPrimaryVariant">@color/indigo_700</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="android:statusBarColor">@color/dark_bg</item>
+        <item name="android:windowBackground">@color/dark_bg</item>
+    </style>
+    <style name="Theme.Sunlo" parent="Base.Theme.Sunlo"/>
+    <style name="Theme.Sunlo.Splash" parent="Theme.Sunlo">
+        <item name="android:windowBackground">@drawable/splash_background</item>
+        <item name="android:statusBarColor">@color/dark_bg</item>
+    </style>
+</resources>

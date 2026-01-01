@@ -1,0 +1,21 @@
+<svg viewBox="0 0 140 140" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="140" height="140" fill="#000000"/>
+  <!-- The "S" Icon - Stylized, Straight, Musical -->
+  <!-- Centered in 140x140 square. Original path was in 140x40 context with icon at roughly (12,4) to (28,36) -->
+  <!-- Original path: M24 10 C 24 4, 12 4, 12 12 C 12 20, 28 20, 28 28 C 28 36, 16 36, 16 30 -->
+  <!-- The icon is roughly 16x32 in size. -->
+  <!-- We want to scale it up to fill the icon area appropriately. -->
+  <!-- Let's scale by 3x and center it. -->
+  <!-- Center of 140 is 70. -->
+  <!-- Path center x approx 20. Path center y approx 20. -->
+  <!-- Translate(-20, -20) -> Scale(3) -> Translate(70, 70) -->
+  <g transform="translate(70, 70) scale(3.5) translate(-20, -20)">
+    <path
+      d="M24 10 C 24 4, 12 4, 12 12 C 12 20, 28 20, 28 28 C 28 36, 16 36, 16 30"
+      stroke="white"
+      stroke-width="4"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+    />
+  </g>
+</svg>

@@ -1,0 +1,23 @@
+R_DEF: Internal format may change without notice
+local
+color black
+color dark_bg
+color indigo_500
+color indigo_700
+color white
+drawable custom_progress_bar
+drawable ic_sunlo_logo
+drawable splash
+drawable splash_background
+drawable splash_vector
+id progressBar
+id webview
+layout activity_main
+mipmap ic_launcher
+mipmap ic_launcher_round
+string app_name
+style Base.Theme.Sunlo
+style Theme.Sunlo
+style Theme.Sunlo.Splash
+xml backup_rules
+xml data_extraction_rules

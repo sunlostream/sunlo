@@ -1,0 +1,19 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.sunlo.app-mergeReleaseResources-32:/values-port/values-port.xml",
+            "map": [
+                {
+                    "source": "C:\\Users\\ITsupportPlant\\.gradle\\caches\\9.2.1\\transforms\\11120582cce698150e3982633678841a\\workspace\\transformed\\appcompat-1.6.1\\res\\values-port\\values-port.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endColumns": "55",
+                        "endOffsets": "106"
+                    }
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,205 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.sunlo.app"
+4    android:versionCode="3"
+5    android:versionName="1.2" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="24"
+9        android:targetSdkVersion="34" />
+10
+11    <uses-permission android:name="android.permission.INTERNET" />
+11-->D:\Projects\Sunlo\android_app\app\src\main\AndroidManifest.xml:5:5-67
+11-->D:\Projects\Sunlo\android_app\app\src\main\AndroidManifest.xml:5:22-64
+12    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+12-->D:\Projects\Sunlo\android_app\app\src\main\AndroidManifest.xml:6:5-79
+12-->D:\Projects\Sunlo\android_app\app\src\main\AndroidManifest.xml:6:22-76
+13    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+13-->D:\Projects\Sunlo\android_app\app\src\main\AndroidManifest.xml:7:5-77
+13-->D:\Projects\Sunlo\android_app\app\src\main\AndroidManifest.xml:7:22-74
+14    <uses-permission android:name="android.permission.MEDIA_CONTENT_CONTROL" />
+14-->D:\Projects\Sunlo\android_app\app\src\main\AndroidManifest.xml:8:5-116
+14-->D:\Projects\Sunlo\android_app\app\src\main\AndroidManifest.xml:8:22-77
+15
+16    <permission
+16-->[androidx.core:core:1.9.0] C:\Users\ITsupportPlant\.gradle\caches\9.2.1\transforms\b27fab9b7633fcceb52d4f3e980ecb19\workspace\transformed\core-1.9.0\AndroidManifest.xml:22:5-24:47
+17        android:name="com.sunlo.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+17-->[androidx.core:core:1.9.0] C:\Users\ITsupportPlant\.gradle\caches\9.2.1\transforms\b27fab9b7633fcceb52d4f3e980ecb19\workspace\transformed\core-1.9.0\AndroidManifest.xml:23:9-81
+18        android:protectionLevel="signature" />
+18-->[androidx.core:core:1.9.0] C:\Users\ITsupportPlant\.gradle\caches\9.2.1\transforms\b27fab9b7633fcceb52d4f3e980ecb19\workspace\transformed\core-1.9.0\AndroidManifest.xml:24:9-44
+19
+20    <uses-permission android:name="com.sunlo.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+20-->[androidx.core:core:1.9.0] C:\Users\ITsupportPlant\.gradle\caches\9.2.1\transforms\b27fab9b7633fcceb52d4f3e980ecb19\workspace\transformed\core-1.9.0\AndroidManifest.xml:26:5-97
+20-->[androidx.core:core:1.9.0] C:\Users\ITsupportPlant\.gradle\caches\9.2.1\transforms\b27fab9b7633fcceb52d4f3e980ecb19\workspace\transformed\core-1.9.0\AndroidManifest.xml:26:22-94
+21
+22    <application
+22-->D:\Projects\Sunlo\android_app\app\src\main\AndroidManifest.xml:10:5-49:19
+23        android:allowBackup="true"
+23-->D:\Projects\Sunlo\android_app\app\src\main\AndroidManifest.xml:11:9-35
+24        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+24-->[androidx.core:core:1.9.0] C:\Users\ITsupportPlant\.gradle\caches\9.2.1\transforms\b27fab9b7633fcceb52d4f3e980ecb19\workspace\transformed\core-1.9.0\AndroidManifest.xml:28:18-86
+25        android:dataExtractionRules="@xml/data_extraction_rules"
+25-->D:\Projects\Sunlo\android_app\app\src\main\AndroidManifest.xml:12:9-65
+26        android:extractNativeLibs="false"
+27        android:fullBackupContent="@xml/backup_rules"
+27-->D:\Projects\Sunlo\android_app\app\src\main\AndroidManifest.xml:13:9-54
+28        android:icon="@mipmap/ic_launcher"
+28-->D:\Projects\Sunlo\android_app\app\src\main\AndroidManifest.xml:14:9-43
+29        android:label="@string/app_name"
+29-->D:\Projects\Sunlo\android_app\app\src\main\AndroidManifest.xml:15:9-41
+30        android:roundIcon="@mipmap/ic_launcher_round"
+30-->D:\Projects\Sunlo\android_app\app\src\main\AndroidManifest.xml:16:9-54
+31        android:supportsRtl="true"
+31-->D:\Projects\Sunlo\android_app\app\src\main\AndroidManifest.xml:17:9-35
+32        android:theme="@style/Theme.Sunlo" >
+32-->D:\Projects\Sunlo\android_app\app\src\main\AndroidManifest.xml:18:9-43
+33        <activity
+33-->D:\Projects\Sunlo\android_app\app\src\main\AndroidManifest.xml:21:9-43:20
+34            android:name="com.sunlo.app.MainActivity"
+34-->D:\Projects\Sunlo\android_app\app\src\main\AndroidManifest.xml:22:13-41
+35            android:configChanges="orientation|screenSize|screenLayout|keyboardHidden"
+35-->D:\Projects\Sunlo\android_app\app\src\main\AndroidManifest.xml:24:13-87
+36            android:exported="true"
+36-->D:\Projects\Sunlo\android_app\app\src\main\AndroidManifest.xml:23:13-36
+37            android:supportsPictureInPicture="false"
+37-->D:\Projects\Sunlo\android_app\app\src\main\AndroidManifest.xml:26:13-53
+38            android:theme="@style/Theme.Sunlo.Splash" >
+38-->D:\Projects\Sunlo\android_app\app\src\main\AndroidManifest.xml:25:13-54
+39            <intent-filter>
+39-->D:\Projects\Sunlo\android_app\app\src\main\AndroidManifest.xml:27:13-30:29
+40                <action android:name="android.intent.action.MAIN" />
+40-->D:\Projects\Sunlo\android_app\app\src\main\AndroidManifest.xml:28:17-69
+40-->D:\Projects\Sunlo\android_app\app\src\main\AndroidManifest.xml:28:25-66
+41
+42                <category android:name="android.intent.category.LAUNCHER" />
+42-->D:\Projects\Sunlo\android_app\app\src\main\AndroidManifest.xml:29:17-77
+42-->D:\Projects\Sunlo\android_app\app\src\main\AndroidManifest.xml:29:27-74
+43            </intent-filter>
+44            <!-- Deep links: sunlo://app/... -->
+45            <intent-filter>
+45-->D:\Projects\Sunlo\android_app\app\src\main\AndroidManifest.xml:32:13-37:29
+46                <action android:name="android.intent.action.VIEW" />
+46-->D:\Projects\Sunlo\android_app\app\src\main\AndroidManifest.xml:33:17-69
+46-->D:\Projects\Sunlo\android_app\app\src\main\AndroidManifest.xml:33:25-66
+47
+48                <category android:name="android.intent.category.DEFAULT" />
+48-->D:\Projects\Sunlo\android_app\app\src\main\AndroidManifest.xml:34:17-76
+48-->D:\Projects\Sunlo\android_app\app\src\main\AndroidManifest.xml:34:27-73
+49                <category android:name="android.intent.category.BROWSABLE" />
+49-->D:\Projects\Sunlo\android_app\app\src\main\AndroidManifest.xml:35:17-78
+49-->D:\Projects\Sunlo\android_app\app\src\main\AndroidManifest.xml:35:27-75
+50
+51                <data
+51-->D:\Projects\Sunlo\android_app\app\src\main\AndroidManifest.xml:36:17-67
+52                    android:host="app"
+52-->D:\Projects\Sunlo\android_app\app\src\main\AndroidManifest.xml:36:46-64
+53                    android:scheme="sunlo" />
+53-->D:\Projects\Sunlo\android_app\app\src\main\AndroidManifest.xml:36:23-45
+54            </intent-filter>
+55            <!-- Voice search play -->
+56            <intent-filter>
+56-->D:\Projects\Sunlo\android_app\app\src\main\AndroidManifest.xml:39:13-42:29
+57                <action android:name="android.media.action.MEDIA_PLAY_FROM_SEARCH" />
+57-->D:\Projects\Sunlo\android_app\app\src\main\AndroidManifest.xml:40:17-86
+57-->D:\Projects\Sunlo\android_app\app\src\main\AndroidManifest.xml:40:25-83
+58
+59                <category android:name="android.intent.category.DEFAULT" />
+59-->D:\Projects\Sunlo\android_app\app\src\main\AndroidManifest.xml:34:17-76
+59-->D:\Projects\Sunlo\android_app\app\src\main\AndroidManifest.xml:34:27-73
+60            </intent-filter>
+61        </activity>
+62
+63        <service
+63-->D:\Projects\Sunlo\android_app\app\src\main\AndroidManifest.xml:45:9-48:61
+64            android:name="com.sunlo.app.PlaybackService"
+64-->D:\Projects\Sunlo\android_app\app\src\main\AndroidManifest.xml:46:13-44
+65            android:exported="false"
+65-->D:\Projects\Sunlo\android_app\app\src\main\AndroidManifest.xml:47:13-37
+66            android:foregroundServiceType="mediaPlayback" />
+66-->D:\Projects\Sunlo\android_app\app\src\main\AndroidManifest.xml:48:13-58
+67
+68        <meta-data
+68-->[com.google.android.gms:play-services-basement:18.1.0] C:\Users\ITsupportPlant\.gradle\caches\9.2.1\transforms\deb45a4cb4b66c1c74141f19b38892c2\workspace\transformed\jetified-play-services-basement-18.1.0\AndroidManifest.xml:21:9-23:69
+69            android:name="com.google.android.gms.version"
+69-->[com.google.android.gms:play-services-basement:18.1.0] C:\Users\ITsupportPlant\.gradle\caches\9.2.1\transforms\deb45a4cb4b66c1c74141f19b38892c2\workspace\transformed\jetified-play-services-basement-18.1.0\AndroidManifest.xml:22:13-58
+70            android:value="@integer/google_play_services_version" />
+70-->[com.google.android.gms:play-services-basement:18.1.0] C:\Users\ITsupportPlant\.gradle\caches\9.2.1\transforms\deb45a4cb4b66c1c74141f19b38892c2\workspace\transformed\jetified-play-services-basement-18.1.0\AndroidManifest.xml:23:13-66
+71
+72        <provider
+72-->[androidx.emoji2:emoji2:1.2.0] C:\Users\ITsupportPlant\.gradle\caches\9.2.1\transforms\4c3f579fb68fb191d997ce8809b1f868\workspace\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:24:9-32:20
+73            android:name="androidx.startup.InitializationProvider"
+73-->[androidx.emoji2:emoji2:1.2.0] C:\Users\ITsupportPlant\.gradle\caches\9.2.1\transforms\4c3f579fb68fb191d997ce8809b1f868\workspace\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:25:13-67
+74            android:authorities="com.sunlo.app.androidx-startup"
+74-->[androidx.emoji2:emoji2:1.2.0] C:\Users\ITsupportPlant\.gradle\caches\9.2.1\transforms\4c3f579fb68fb191d997ce8809b1f868\workspace\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:26:13-68
+75            android:exported="false" >
+75-->[androidx.emoji2:emoji2:1.2.0] C:\Users\ITsupportPlant\.gradle\caches\9.2.1\transforms\4c3f579fb68fb191d997ce8809b1f868\workspace\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:27:13-37
+76            <meta-data
+76-->[androidx.emoji2:emoji2:1.2.0] C:\Users\ITsupportPlant\.gradle\caches\9.2.1\transforms\4c3f579fb68fb191d997ce8809b1f868\workspace\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:29:13-31:52
+77                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+77-->[androidx.emoji2:emoji2:1.2.0] C:\Users\ITsupportPlant\.gradle\caches\9.2.1\transforms\4c3f579fb68fb191d997ce8809b1f868\workspace\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:30:17-75
+78                android:value="androidx.startup" />
+78-->[androidx.emoji2:emoji2:1.2.0] C:\Users\ITsupportPlant\.gradle\caches\9.2.1\transforms\4c3f579fb68fb191d997ce8809b1f868\workspace\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:31:17-49
+79            <meta-data
+79-->[androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\ITsupportPlant\.gradle\caches\9.2.1\transforms\499bdbdf50b5c55d806d718c1b5ef77e\workspace\transformed\jetified-lifecycle-process-2.6.1\AndroidManifest.xml:29:13-31:52
+80                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+80-->[androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\ITsupportPlant\.gradle\caches\9.2.1\transforms\499bdbdf50b5c55d806d718c1b5ef77e\workspace\transformed\jetified-lifecycle-process-2.6.1\AndroidManifest.xml:30:17-78
+81                android:value="androidx.startup" />
+81-->[androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\ITsupportPlant\.gradle\caches\9.2.1\transforms\499bdbdf50b5c55d806d718c1b5ef77e\workspace\transformed\jetified-lifecycle-process-2.6.1\AndroidManifest.xml:31:17-49
+82            <meta-data
+82-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\ITsupportPlant\.gradle\caches\9.2.1\transforms\9bc9d3cc0a17c1307759aa843e1688b9\workspace\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:29:13-31:52
+83                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+83-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\ITsupportPlant\.gradle\caches\9.2.1\transforms\9bc9d3cc0a17c1307759aa843e1688b9\workspace\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:30:17-85
+84                android:value="androidx.startup" />
+84-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\ITsupportPlant\.gradle\caches\9.2.1\transforms\9bc9d3cc0a17c1307759aa843e1688b9\workspace\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:31:17-49
+85        </provider>
+86
+87        <receiver
+87-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\ITsupportPlant\.gradle\caches\9.2.1\transforms\9bc9d3cc0a17c1307759aa843e1688b9\workspace\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:34:9-52:20
+88            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+88-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\ITsupportPlant\.gradle\caches\9.2.1\transforms\9bc9d3cc0a17c1307759aa843e1688b9\workspace\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:35:13-76
+89            android:directBootAware="false"
+89-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\ITsupportPlant\.gradle\caches\9.2.1\transforms\9bc9d3cc0a17c1307759aa843e1688b9\workspace\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:36:13-44
+90            android:enabled="true"
+90-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\ITsupportPlant\.gradle\caches\9.2.1\transforms\9bc9d3cc0a17c1307759aa843e1688b9\workspace\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:37:13-35
+91            android:exported="true"
+91-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\ITsupportPlant\.gradle\caches\9.2.1\transforms\9bc9d3cc0a17c1307759aa843e1688b9\workspace\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:38:13-36
+92            android:permission="android.permission.DUMP" >
+92-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\ITsupportPlant\.gradle\caches\9.2.1\transforms\9bc9d3cc0a17c1307759aa843e1688b9\workspace\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:39:13-57
+93            <intent-filter>
+93-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\ITsupportPlant\.gradle\caches\9.2.1\transforms\9bc9d3cc0a17c1307759aa843e1688b9\workspace\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:40:13-42:29
+94                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+94-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\ITsupportPlant\.gradle\caches\9.2.1\transforms\9bc9d3cc0a17c1307759aa843e1688b9\workspace\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:41:17-91
+94-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\ITsupportPlant\.gradle\caches\9.2.1\transforms\9bc9d3cc0a17c1307759aa843e1688b9\workspace\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:41:25-88
+95            </intent-filter>
+96            <intent-filter>
+96-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\ITsupportPlant\.gradle\caches\9.2.1\transforms\9bc9d3cc0a17c1307759aa843e1688b9\workspace\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:43:13-45:29
+97                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+97-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\ITsupportPlant\.gradle\caches\9.2.1\transforms\9bc9d3cc0a17c1307759aa843e1688b9\workspace\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:44:17-85
+97-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\ITsupportPlant\.gradle\caches\9.2.1\transforms\9bc9d3cc0a17c1307759aa843e1688b9\workspace\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:44:25-82
+98            </intent-filter>
+99            <intent-filter>
+99-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\ITsupportPlant\.gradle\caches\9.2.1\transforms\9bc9d3cc0a17c1307759aa843e1688b9\workspace\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:46:13-48:29
+100                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+100-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\ITsupportPlant\.gradle\caches\9.2.1\transforms\9bc9d3cc0a17c1307759aa843e1688b9\workspace\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:47:17-88
+100-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\ITsupportPlant\.gradle\caches\9.2.1\transforms\9bc9d3cc0a17c1307759aa843e1688b9\workspace\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:47:25-85
+101            </intent-filter>
+102            <intent-filter>
+102-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\ITsupportPlant\.gradle\caches\9.2.1\transforms\9bc9d3cc0a17c1307759aa843e1688b9\workspace\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:49:13-51:29
+103                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+103-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\ITsupportPlant\.gradle\caches\9.2.1\transforms\9bc9d3cc0a17c1307759aa843e1688b9\workspace\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:50:17-95
+103-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\ITsupportPlant\.gradle\caches\9.2.1\transforms\9bc9d3cc0a17c1307759aa843e1688b9\workspace\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:50:25-92
+104            </intent-filter>
+105        </receiver> <!-- The activities will be merged into the manifest of the hosting app. -->
+106        <activity
+106-->[com.google.android.play:core-common:2.0.3] C:\Users\ITsupportPlant\.gradle\caches\9.2.1\transforms\b878b7a4094c9545061cb9de6d1aa95b\workspace\transformed\jetified-core-common-2.0.3\AndroidManifest.xml:14:9-18:65
+107            android:name="com.google.android.play.core.common.PlayCoreDialogWrapperActivity"
+107-->[com.google.android.play:core-common:2.0.3] C:\Users\ITsupportPlant\.gradle\caches\9.2.1\transforms\b878b7a4094c9545061cb9de6d1aa95b\workspace\transformed\jetified-core-common-2.0.3\AndroidManifest.xml:15:13-93
+108            android:exported="false"
+108-->[com.google.android.play:core-common:2.0.3] C:\Users\ITsupportPlant\.gradle\caches\9.2.1\transforms\b878b7a4094c9545061cb9de6d1aa95b\workspace\transformed\jetified-core-common-2.0.3\AndroidManifest.xml:16:13-37
+109            android:stateNotNeeded="true"
+109-->[com.google.android.play:core-common:2.0.3] C:\Users\ITsupportPlant\.gradle\caches\9.2.1\transforms\b878b7a4094c9545061cb9de6d1aa95b\workspace\transformed\jetified-core-common-2.0.3\AndroidManifest.xml:17:13-42
+110            android:theme="@style/Theme.PlayCore.Transparent" />
+110-->[com.google.android.play:core-common:2.0.3] C:\Users\ITsupportPlant\.gradle\caches\9.2.1\transforms\b878b7a4094c9545061cb9de6d1aa95b\workspace\transformed\jetified-core-common-2.0.3\AndroidManifest.xml:18:13-62
+111    </application>
+112
+113</manifest>

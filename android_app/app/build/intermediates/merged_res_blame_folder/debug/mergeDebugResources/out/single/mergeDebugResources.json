@@ -1,0 +1,134 @@
+[
+    {
+        "merged": "C:\\Users\\ITsupportPlant\\.gradle\\daemon\\9.2.1\\com.sunlo.app-debug-34:\\mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "C:\\Users\\ITsupportPlant\\.gradle\\daemon\\9.2.1\\com.sunlo.app-main-36:\\mipmap-anydpi-v26\\ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.sunlo.app-debug-34:/mipmap-xxhdpi_ic_launcher.png.flat",
+        "source": "com.sunlo.app-main-36:/mipmap-xxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "C:\\Users\\ITsupportPlant\\.gradle\\daemon\\9.2.1\\com.sunlo.app-debug-34:\\xml_data_extraction_rules.xml.flat",
+        "source": "C:\\Users\\ITsupportPlant\\.gradle\\daemon\\9.2.1\\com.sunlo.app-main-36:\\xml\\data_extraction_rules.xml"
+    },
+    {
+        "merged": "com.sunlo.app-debug-34:/mipmap-hdpi_ic_launcher_round.png.flat",
+        "source": "com.sunlo.app-main-36:/mipmap-hdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "C:\\Users\\ITsupportPlant\\.gradle\\daemon\\9.2.1\\com.sunlo.app-debug-34:\\drawable_splash_background.xml.flat",
+        "source": "C:\\Users\\ITsupportPlant\\.gradle\\daemon\\9.2.1\\com.sunlo.app-main-36:\\drawable\\splash_background.xml"
+    },
+    {
+        "merged": "com.sunlo.app-debug-34:/mipmap-xxxhdpi_ic_launcher_round.png.flat",
+        "source": "com.sunlo.app-main-36:/mipmap-xxxhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "C:\\Users\\ITsupportPlant\\.gradle\\daemon\\9.2.1\\com.sunlo.app-debug-34:\\drawable_ic_sunlo_logo.xml.flat",
+        "source": "C:\\Users\\ITsupportPlant\\.gradle\\daemon\\9.2.1\\com.sunlo.app-main-36:\\drawable\\ic_sunlo_logo.xml"
+    },
+    {
+        "merged": "C:\\Users\\ITsupportPlant\\.gradle\\daemon\\9.2.1\\com.sunlo.app-debug-34:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\ITsupportPlant\\.gradle\\daemon\\9.2.1\\com.sunlo.app-main-36:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "com.sunlo.app-debug-34:/mipmap-hdpi_ic_launcher.png.flat",
+        "source": "com.sunlo.app-main-36:/mipmap-hdpi/ic_launcher.png"
+    },
+    {
+        "merged": "C:\\Users\\ITsupportPlant\\.gradle\\daemon\\9.2.1\\com.sunlo.app-debug-34:\\mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "C:\\Users\\ITsupportPlant\\.gradle\\daemon\\9.2.1\\com.sunlo.app-main-36:\\mipmap-anydpi-v26\\ic_launcher.xml"
+    },
+    {
+        "merged": "C:\\Users\\ITsupportPlant\\.gradle\\daemon\\9.2.1\\com.sunlo.app-debug-34:\\mipmap-xhdpi_ic_launcher.png.flat",
+        "source": "C:\\Users\\ITsupportPlant\\.gradle\\daemon\\9.2.1\\com.sunlo.app-main-36:\\mipmap-xhdpi\\ic_launcher.png"
+    },
+    {
+        "merged": "C:\\Users\\ITsupportPlant\\.gradle\\daemon\\9.2.1\\com.sunlo.app-debug-34:\\mipmap-mdpi_ic_launcher.png.flat",
+        "source": "C:\\Users\\ITsupportPlant\\.gradle\\daemon\\9.2.1\\com.sunlo.app-main-36:\\mipmap-mdpi\\ic_launcher.png"
+    },
+    {
+        "merged": "com.sunlo.app-debug-34:/drawable_ic_sunlo_logo.xml.flat",
+        "source": "com.sunlo.app-main-36:/drawable/ic_sunlo_logo.xml"
+    },
+    {
+        "merged": "C:\\Users\\ITsupportPlant\\.gradle\\daemon\\9.2.1\\com.sunlo.app-debug-34:\\mipmap-mdpi_ic_launcher_round.png.flat",
+        "source": "C:\\Users\\ITsupportPlant\\.gradle\\daemon\\9.2.1\\com.sunlo.app-main-36:\\mipmap-mdpi\\ic_launcher_round.png"
+    },
+    {
+        "merged": "com.sunlo.app-debug-34:/mipmap-xxxhdpi_ic_launcher.png.flat",
+        "source": "com.sunlo.app-main-36:/mipmap-xxxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "C:\\Users\\ITsupportPlant\\.gradle\\daemon\\9.2.1\\com.sunlo.app-debug-34:\\mipmap-xxxhdpi_ic_launcher.png.flat",
+        "source": "C:\\Users\\ITsupportPlant\\.gradle\\daemon\\9.2.1\\com.sunlo.app-main-36:\\mipmap-xxxhdpi\\ic_launcher.png"
+    },
+    {
+        "merged": "com.sunlo.app-debug-34:/mipmap-xhdpi_ic_launcher_round.png.flat",
+        "source": "com.sunlo.app-main-36:/mipmap-xhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "C:\\Users\\ITsupportPlant\\.gradle\\daemon\\9.2.1\\com.sunlo.app-debug-34:\\mipmap-xxhdpi_ic_launcher.png.flat",
+        "source": "C:\\Users\\ITsupportPlant\\.gradle\\daemon\\9.2.1\\com.sunlo.app-main-36:\\mipmap-xxhdpi\\ic_launcher.png"
+    },
+    {
+        "merged": "C:\\Users\\ITsupportPlant\\.gradle\\daemon\\9.2.1\\com.sunlo.app-debug-34:\\xml_backup_rules.xml.flat",
+        "source": "C:\\Users\\ITsupportPlant\\.gradle\\daemon\\9.2.1\\com.sunlo.app-main-36:\\xml\\backup_rules.xml"
+    },
+    {
+        "merged": "com.sunlo.app-debug-34:/mipmap-xhdpi_ic_launcher.png.flat",
+        "source": "com.sunlo.app-main-36:/mipmap-xhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "C:\\Users\\ITsupportPlant\\.gradle\\daemon\\9.2.1\\com.sunlo.app-debug-34:\\mipmap-xxxhdpi_ic_launcher_round.png.flat",
+        "source": "C:\\Users\\ITsupportPlant\\.gradle\\daemon\\9.2.1\\com.sunlo.app-main-36:\\mipmap-xxxhdpi\\ic_launcher_round.png"
+    },
+    {
+        "merged": "C:\\Users\\ITsupportPlant\\.gradle\\daemon\\9.2.1\\com.sunlo.app-debug-34:\\drawable_custom_progress_bar.xml.flat",
+        "source": "C:\\Users\\ITsupportPlant\\.gradle\\daemon\\9.2.1\\com.sunlo.app-main-36:\\drawable\\custom_progress_bar.xml"
+    },
+    {
+        "merged": "C:\\Users\\ITsupportPlant\\.gradle\\daemon\\9.2.1\\com.sunlo.app-debug-34:\\mipmap-xxhdpi_ic_launcher_round.png.flat",
+        "source": "C:\\Users\\ITsupportPlant\\.gradle\\daemon\\9.2.1\\com.sunlo.app-main-36:\\mipmap-xxhdpi\\ic_launcher_round.png"
+    },
+    {
+        "merged": "com.sunlo.app-debug-34:/mipmap-mdpi_ic_launcher_round.png.flat",
+        "source": "com.sunlo.app-main-36:/mipmap-mdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "C:\\Users\\ITsupportPlant\\.gradle\\daemon\\9.2.1\\com.sunlo.app-debug-34:\\drawable_splash.png.flat",
+        "source": "C:\\Users\\ITsupportPlant\\.gradle\\daemon\\9.2.1\\com.sunlo.app-main-36:\\drawable\\splash.png"
+    },
+    {
+        "merged": "com.sunlo.app-debug-34:/drawable_splash_vector.xml.flat",
+        "source": "com.sunlo.app-main-36:/drawable/splash_vector.xml"
+    },
+    {
+        "merged": "com.sunlo.app-debug-34:/drawable_splash.png.flat",
+        "source": "com.sunlo.app-main-36:/drawable/splash.png"
+    },
+    {
+        "merged": "C:\\Users\\ITsupportPlant\\.gradle\\daemon\\9.2.1\\com.sunlo.app-debug-34:\\drawable_splash_vector.xml.flat",
+        "source": "C:\\Users\\ITsupportPlant\\.gradle\\daemon\\9.2.1\\com.sunlo.app-main-36:\\drawable\\splash_vector.xml"
+    },
+    {
+        "merged": "C:\\Users\\ITsupportPlant\\.gradle\\daemon\\9.2.1\\com.sunlo.app-debug-34:\\mipmap-xhdpi_ic_launcher_round.png.flat",
+        "source": "C:\\Users\\ITsupportPlant\\.gradle\\daemon\\9.2.1\\com.sunlo.app-main-36:\\mipmap-xhdpi\\ic_launcher_round.png"
+    },
+    {
+        "merged": "C:\\Users\\ITsupportPlant\\.gradle\\daemon\\9.2.1\\com.sunlo.app-debug-34:\\mipmap-hdpi_ic_launcher_round.png.flat",
+        "source": "C:\\Users\\ITsupportPlant\\.gradle\\daemon\\9.2.1\\com.sunlo.app-main-36:\\mipmap-hdpi\\ic_launcher_round.png"
+    },
+    {
+        "merged": "C:\\Users\\ITsupportPlant\\.gradle\\daemon\\9.2.1\\com.sunlo.app-debug-34:\\mipmap-hdpi_ic_launcher.png.flat",
+        "source": "C:\\Users\\ITsupportPlant\\.gradle\\daemon\\9.2.1\\com.sunlo.app-main-36:\\mipmap-hdpi\\ic_launcher.png"
+    },
+    {
+        "merged": "com.sunlo.app-debug-34:/mipmap-mdpi_ic_launcher.png.flat",
+        "source": "com.sunlo.app-main-36:/mipmap-mdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.sunlo.app-debug-34:/mipmap-xxhdpi_ic_launcher_round.png.flat",
+        "source": "com.sunlo.app-main-36:/mipmap-xxhdpi/ic_launcher_round.png"
+    }
+]
